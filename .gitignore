@@ -1,0 +1,25 @@
+node_modules
+# Keep environment variables out of version control
+.env
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Prisma generated files
+/generated/prisma
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
